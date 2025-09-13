@@ -1,0 +1,9 @@
+git init
+git confi--global user.name"username"
+git config---gobal user.email"email"
+git config--list (q)
+git status
+git add -A or git add img4.jpg index.html
+git commit -m "message"
+git remote add "name" "path"
+git push "name" master
