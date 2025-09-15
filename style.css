@@ -1,7 +1,7 @@
 .main{
     width: 100%;
     height: 700px;
-    background-image: url('../img4.jpg');
+    background-image: url('./img4.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
@@ -14,3 +14,45 @@
     background-color: antiquewhite;
 
 }
+.main{
+    position: relative;
+    position:absolute;
+    position:fixed;
+    top: 0px;
+    left: 100px;
+    position: sticky;
+}
+.main{
+    width: 100px;
+    height: 200px;
+    background-color: #6ab9cb;
+}
+.main{
+    position: relative;
+    left: 100px;
+     position: absolute;
+     left: 100px;
+
+     position: fixed;
+     left: 100px;
+     position: sticky;
+     left: 100px;
+
+}
+
+/* .main{
+    width: 400px;
+    height: 200px;
+    background-color: black;
+    border: 1px solid black;
+    position: relative;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    border: 1px solid black;
+    position: absolute;
+    bottom: 0px;
+    left: 50px;
+} */
